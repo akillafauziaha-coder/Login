@@ -1,0 +1,51 @@
+# Persiapan
+- daftar akun github
+- install git software
+- download ekstensi github
+
+# github
+1. buat repository
+	https://github.com/akillafauziaha-coder/UTS-RPL
+	https://github.com/akillafauziaha-coder/UTS-RPL.git
+
+	https://github.com/akillafauziaha-coder/Login.git
+
+2. cek repository setelah commit program dari vscode
+
+3. tambahkan contributor
+
+# vscode
+1. login akun github di vscode
+	git --version
+	git config --global user.name "akillafauziaha-coder"
+	git config --global user.email "akillafauziah.a@gmail.com"
+	git config --global --list
+		user.name=akillafauziaha-coder
+		user.email=akillafauziah.a@gmail.com
+
+2. inisiasi folder program
+	git init
+		Reinitialized existing Git repository in C:/Users/usER/Documents/KULIAH/RPL/uts/.git/
+
+3. commit pertama kali
+	git add .
+	git commit -m "first commit"
+		[main (root-commit) 13a647e] commit pertama akilla
+		 2 files changed, 105 insertions(+)
+		 create mode 100644 import tkinter as tk.py
+		 create mode 100644 uts.py
+
+4. commit push & pull
+	git remote add origin https://github.com/akillafauziaha-coder/UTS-RPL.git
+	git branch -M main
+	git push -u origin main
+
+
+
+
+
+
+
+
+
+
